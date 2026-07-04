@@ -1,0 +1,16 @@
+Options used:
+   --mesh ../meshes/torus.vtk
+   --order 1
+   --refine 3
+   --problem T
+   --solution sincos
+   --regularize
+   --alpha 1000
+   --beta -1
+   --gamma 1
+Expected convergence rate: 1.5
+L2 Error              L2 Rate        NDOFs      mesh diameter h_max
+3.034592e-03         0.000000       10944      3.180903e-01         
+6.468676e-04         2.229960       87552      1.590452e-01         
+1.516864e-04         2.092378       700416     7.952258e-02         
+3.652882e-05         2.053985       5603328    3.976129e-02         

@@ -1,0 +1,12 @@
+Options used:
+   --mesh ../meshes/escher.mesh
+   --order 1
+   --refine 2
+   --problem R
+   --solution quadratic
+   --regularize
+Expected convergence rate: 1.5
+             L2 Error       L2 Rate      NDOFs  mesh diameter h_max
+         3.822135e-01       0.000000       1344         1.296108e+00
+         9.469874e-02       2.012962      10752         6.480539e-01
+         2.357898e-02       2.005844      86016         3.240269e-01

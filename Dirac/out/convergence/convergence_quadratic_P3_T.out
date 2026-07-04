@@ -1,0 +1,11 @@
+Options used:
+   --mesh ../meshes/beam-tet.mesh
+   --order 3
+   --refine 2
+   --problem T
+   --solution quadratic
+Expected convergence rate: 3.5
+             L2 Error       L2 Rate      NDOFs  mesh diameter h_max
+         2.178671e-02       0.000000       7680         1.122462e+00
+         3.474619e-03       2.648522      61440         5.612310e-01
+         5.769211e-04       2.590409     491520         2.806155e-01

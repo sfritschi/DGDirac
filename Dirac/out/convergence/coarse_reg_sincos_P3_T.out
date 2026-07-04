@@ -1,0 +1,13 @@
+Options used:
+   --mesh ../meshes/coarse.mesh
+   --order 3
+   --refine 3
+   --problem T
+   --solution sincos
+   --regularize
+Expected convergence rate: 3.5
+L2 Error              L2 Rate        NDOFs      mesh diameter h_max
+4.677875e+01         0.000000       960        1.122462e+01         
+1.074500e+01         2.122187       7680       5.612310e+00         
+1.530624e+00         2.811474       61440      2.806155e+00         
+1.350238e-01         3.502834       491520     1.403078e+00         
